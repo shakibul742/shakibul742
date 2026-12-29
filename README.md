@@ -1,32 +1,47 @@
 ```text
-╭─ shakibul742 ─ ~
-╰─❯ ./about_me.exe
-
-  ┌─ about_me.exe ─────┬──────────────────────────────────────────────────────┐
-  │   KEY              │  VALUE                                               │
-  ├────────────────────┼──────────────────────────────────────────────────────┤
-  │   whoami.exe       │  CyberSecurity Learner                               │
-  │   username.exe     │  shakibul742                                         │
-  │   name.exe         │  SHAKIBUL ISLAM                                      │
-  │   degree.exe       │  B.Sc. in Computer Science & Engineering             │
-  │   university.exe   │  Pabna University of Science and Technology (PUST)   │
-  │   focus.exe        │  Defensive Security, SOC Analyst                     │
-  │   location.exe     │  Bangladesh                                          │
-  └────────────────────┴──────────────────────────────────────────────────────┘
-
-╭─ shakibul742 ─ ~ ─ took 0.04s
-╰─❯ █
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ●  ●  ●                    shakibul742 : ~/about                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  shakibul742 > ./about_me.exe                                                │
+│                                                                              │
+│     whoami.exe ········ CyberSecurity Learner                                │
+│     username.exe ······ shakibul742                                          │
+│     name.exe ·········· Shakibul Islam                                       │
+│     degree.exe ········ B.Sc. in Computer Science & Engineering              │
+│     university.exe ···· Pabna University of Science and Technology (PUST)    │
+│     focus.exe ········· Defensive Security                                   │
+│     location.exe ······ Bangladesh                                           │
+│                                                                              │
+│  shakibul742 > █                                                             │
+│                                                                              │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ zsh  ·  utf-8                                               exit 0  ·  0.04s │
+╰──────────────────────────────────────────────────────────────────────────────╯
 ```
 
 ## Career Objective
-> To build a career as a Security Operations Center (SOC) Analyst where I can apply my knowledge of threat detection, log analysis, incident investigation, and defensive cybersecurity while continuously learning and contributing to organizational security.
+
+```yaml
+# ~/shakibul742/objective.yml
+career_objective: >-
+  To build a career as a Security Operations Center (SOC) Analyst where I
+  can apply my knowledge of threat detection, log analysis, incident
+  investigation, and defensive cybersecurity while continuously learning
+  and contributing to organizational security.
+```
 
 
 ## Focus Areas
 
-<p align="center">
-  <img src="./assets/focus_areas.svg" alt="Focus Areas">
-</p>
+```ts
+// ~/shakibul742/focus-areas.ts
+export const focusAreas = {
+  detection:     ["SIEM monitoring", "Windows event logs", "Alert triage"],
+  investigation: ["Log analysis", "Digital forensics", "Incident context"],
+  defense:       ["Blue-team labs", "Response simulations", "Network monitoring"],
+} as const;
+```
 
 
 ## Technical Toolkit
