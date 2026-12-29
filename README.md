@@ -1,15 +1,21 @@
-```console
-shakibul742@soc:~$ ./about_me.exe
+```text
+╭─ shakibul742 ─ ~
+╰─❯ ./about_me.exe
 
-  whoami.exe      CyberSecurity Learner
-  username.exe    shakibul742
-  name.exe        SHAKIBUL ISLAM
-  degree.exe      B.Sc. in Computer Science & Engineering
-  university.exe  Pabna University of Science and Technology (PUST)
-  focus.exe       Defensive Security, SOC Analyst
-  location.exe    Bangladesh
+  ┌─ about_me.exe ─────┬──────────────────────────────────────────────────────┐
+  │   KEY              │  VALUE                                               │
+  ├────────────────────┼──────────────────────────────────────────────────────┤
+  │   whoami.exe       │  CyberSecurity Learner                               │
+  │   username.exe     │  shakibul742                                         │
+  │   name.exe         │  SHAKIBUL ISLAM                                      │
+  │   degree.exe       │  B.Sc. in Computer Science & Engineering             │
+  │   university.exe   │  Pabna University of Science and Technology (PUST)   │
+  │   focus.exe        │  Defensive Security, SOC Analyst                     │
+  │   location.exe     │  Bangladesh                                          │
+  └────────────────────┴──────────────────────────────────────────────────────┘
 
-shakibul742@soc:~$ █
+╭─ shakibul742 ─ ~ ─ took 0.04s
+╰─❯ █
 ```
 
 ## Career Objective
