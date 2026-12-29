@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile_3d_hero.svg" alt="Shakibul Islam — 3D Animated Profile Showcase" width="100%" />
+  <img src="./assets/profile_3d_showcase.svg" alt="Shakibul Islam — Profile Showcase" width="100%" />
 </p>
 
 ## Career Objective
