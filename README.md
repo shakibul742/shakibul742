@@ -1,48 +1,51 @@
-```text
-╭──────────────────────────────────────────────────────────────────────────────╮
-│ ●  ●  ●                    shakibul742 : ~/about                             │
-├──────────────────────────────────────────────────────────────────────────────┤
-│                                                                              │
-│  shakibul742 > ./about_me.exe                                                │
-│                                                                              │
-│     whoami.exe ········ CyberSecurity Learner                                │
-│     username.exe ······ shakibul742                                          │
-│     name.exe ·········· Shakibul Islam                                       │
-│     degree.exe ········ B.Sc. in Computer Science & Engineering              │
-│     university.exe ···· Pabna University of Science and Technology (PUST)    │
-│     focus.exe ········· Defensive Security                                   │
-│     location.exe ······ Bangladesh                                           │
-│                                                                              │
-│  shakibul742 > █                                                             │
-│                                                                              │
-├──────────────────────────────────────────────────────────────────────────────┤
-│ zsh  ·  utf-8                                               exit 0  ·  0.04s │
-╰──────────────────────────────────────────────────────────────────────────────╯
-```
+### `shakibul742 ❯ ./about_me.exe`
+
+<table>
+  <tr>
+    <td>whoami.exe</td>
+    <td><b>CyberSecurity Learner</b></td>
+  </tr>
+  <tr>
+    <td>username.exe</td>
+    <td><b>shakibul742</b></td>
+  </tr>
+  <tr>
+    <td>name.exe</td>
+    <td><b>Shakibul Islam</b></td>
+  </tr>
+  <tr>
+    <td>degree.exe</td>
+    <td><b>B.Sc. in Computer Science &amp; Engineering</b></td>
+  </tr>
+  <tr>
+    <td>university.exe</td>
+    <td><b>Pabna University of Science and Technology (PUST)</b></td>
+  </tr>
+  <tr>
+    <td>focus.exe</td>
+    <td><b>Defensive Security</b></td>
+  </tr>
+  <tr>
+    <td>location.exe</td>
+    <td><b>Bangladesh</b></td>
+  </tr>
+</table>
 
 ## Career Objective
 
-```yaml
-# ~/shakibul742/objective.yml
-career_objective: >-
-  To build a career as a Security Operations Center (SOC) Analyst where I
-  can apply my knowledge of threat detection, log analysis, incident
-  investigation, and defensive cybersecurity while continuously learning
-  and contributing to organizational security.
-```
-
+<table>
+  <tr>
+    <td>To build a career as a Security Operations Center (SOC) Analyst where I can apply my knowledge of threat detection, log analysis, incident investigation, and defensive cybersecurity while continuously learning and contributing to organizational security.</td>
+  </tr>
+</table>
 
 ## Focus Areas
 
-```ts
-// ~/shakibul742/focus-areas.ts
-export const focusAreas = {
-  detection:     ["SIEM monitoring", "Windows event logs", "Alert triage"],
-  investigation: ["Log analysis", "Digital forensics", "Incident context"],
-  defense:       ["Blue-team labs", "Response simulations", "Network monitoring"],
-} as const;
-```
-
+| Detection | Investigation | Defense |
+| :-- | :-- | :-- |
+| SIEM monitoring | Log analysis | Blue-team labs |
+| Windows event logs | Digital forensics | Response simulations |
+| Alert triage | Incident context | Network monitoring |
 
 ## Technical Toolkit
 
