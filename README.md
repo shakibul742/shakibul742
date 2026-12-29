@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./assets/terminal_v5.svg" alt="Terminal About Me">
-</p>
+# Shakibul Islam
+
+**Defensive Security · SOC Operations · Digital Forensics**
+
+B.Sc. in Computer Science & Engineering — **Pabna University of Science and Technology (PUST)** · Bangladesh
 
 ## Career Objective
 > To build a career as a Security Operations Center (SOC) Analyst where I can apply my knowledge of threat detection, log analysis, incident investigation, and defensive cybersecurity while continuously learning and contributing to organizational security.
