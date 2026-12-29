@@ -1,8 +1,6 @@
-# Shakibul Islam
-
-**Defensive Security · SOC Operations · Digital Forensics**
-
-B.Sc. in Computer Science & Engineering — **Pabna University of Science and Technology (PUST)** · Bangladesh
+<p align="center">
+  <img src="./assets/profile_3d_hero.svg" alt="Shakibul Islam — 3D Animated Profile Showcase" width="100%" />
+</p>
 
 ## Career Objective
 > To build a career as a Security Operations Center (SOC) Analyst where I can apply my knowledge of threat detection, log analysis, incident investigation, and defensive cybersecurity while continuously learning and contributing to organizational security.

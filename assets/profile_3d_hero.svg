@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Shakibul Islam - 3D Animated Profile Banner">
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="900" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090e18"/>
+    </linearGradient>
+
+    <linearGradient id="stageBorder" x1="0" y1="0" x2="900" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.65"/>
+      <stop offset="40%" stop-color="#30363d" stop-opacity="0.85"/>
+      <stop offset="72%" stop-color="#a371f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Animated 3D Hero Title Metallic Shimmer -->
+    <linearGradient id="heroTextGrad" x1="38" y1="85" x2="520" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#a5d6ff"/>
+      <stop offset="55%" stop-color="#e2c5ff"/>
+      <stop offset="80%" stop-color="#7ee787"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-220;340;-220" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="320;880;320" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="gridFade" x1="0" y1="298" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.02"/>
+      <stop offset="40%" stop-color="#58a6ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.36"/>
+    </linearGradient>
+
+    <linearGradient id="holoBeam" x1="0" y1="355" x2="0" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#a371f7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161f2d"/>
+      <stop offset="100%" stop-color="#0d131d"/>
+    </linearGradient>
+
+    <linearGradient id="prismTopBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#388bfd"/>
+      <stop offset="100%" stop-color="#122d4f"/>
+    </linearGradient>
+    <linearGradient id="prismTopViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#2f1859"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#79c0ff"/>
+      <stop offset="100%" stop-color="#1f6feb"/>
+    </linearGradient>
+
+    <filter id="shadow3d" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="stageClip">
+      <rect x="2" y="2" width="896" height="426" rx="18" ry="18"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, 'Courier New', monospace; }
+      .hero-title { font-size: 42px; font-weight: 900; letter-spacing: 1.8px; }
+      .card-label { font-size: 10.5px; font-weight: 700; letter-spacing: 1.6px; }
+      .hud-caption { font-size: 10.5px; font-weight: 700; letter-spacing: 2px; }
+
+      .float-hero { animation: floatHero 5.5s ease-in-out infinite; }
+      .float-card-1 { animation: floatCard 5.8s ease-in-out infinite; }
+      .float-card-2 { animation: floatCard 5.8s ease-in-out 0.9s infinite; }
+      .float-card-3 { animation: floatCard 5.8s ease-in-out 1.8s infinite; }
+
+      .prism-layer-1 { animation: prismBob1 4.6s ease-in-out infinite; }
+      .prism-layer-2 { animation: prismBob2 4.6s ease-in-out infinite; }
+      .tesseract-outer { animation: cubeFloat 4.6s ease-in-out infinite; }
+      .tesseract-inner { animation: innerCorePulse 2.3s ease-in-out infinite; }
+
+      .pulse-ring { animation: pulseRing 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      .scan-wave { animation: scanFloor 4.5s linear infinite; }
+      .laser-sweep { stroke-dasharray: 110 380; animation: laserDash 3.4s linear infinite; }
+      .orbit-dash { stroke-dasharray: 10 8; animation: orbitSpin 11s linear infinite; }
+
+      @keyframes floatHero {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes floatCard {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(2px, -4px); }
+      }
+      @keyframes prismBob1 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(6px); }
+      }
+      @keyframes prismBob2 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes cubeFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-13px); }
+      }
+      @keyframes innerCorePulse {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes pulseRing {
+        0% { transform: scale(0.8); opacity: 0.95; }
+        100% { transform: scale(2.5); opacity: 0; }
+      }
+      @keyframes scanFloor {
+        0% { transform: translateY(298px); opacity: 0; }
+        20% { opacity: 0.7; }
+        85% { opacity: 0.45; }
+        100% { transform: translateY(428px); opacity: 0; }
+      }
+      @keyframes laserDash {
+        0% { stroke-dashoffset: 490; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes orbitSpin {
+        0% { stroke-dashoffset: 180; }
+        100% { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stageClip)">
+    <!-- 3D Stage Background -->
+    <rect x="2" y="2" width="896" height="426" fill="url(#stageBg)"/>
+
+    <!-- Ambient Volumetric Light Orbs -->
+    <circle cx="185" cy="95" r="220" fill="url(#glowBlue)">
+      <animate attributeName="cx" values="185;235;185" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="754" cy="195" r="205" fill="url(#glowViolet)">
+      <animate attributeName="cy" values="195;160;195" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="490" cy="375" r="195" fill="url(#glowEmerald)">
+      <animate attributeName="cx" values="490;435;490" dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Architectural Backdrop Grid -->
+    <g stroke="#30363d" stroke-opacity="0.24" stroke-width="1">
+      <line x1="0" y1="74" x2="900" y2="74"/>
+      <line x1="622" y1="0" x2="622" y2="430" stroke-dasharray="4 6"/>
+    </g>
+
+    <!-- 3D Vanishing-Point Perspective Cyber Floor -->
+    <g stroke="url(#gridFade)" stroke-width="1.15">
+      <line x1="67.0" y1="298.0" x2="-418.0" y2="428.0" />
+      <line x1="100.6" y1="298.0" x2="-344.0" y2="428.0" />
+      <line x1="134.2" y1="298.0" x2="-270.0" y2="428.0" />
+      <line x1="167.8" y1="298.0" x2="-196.0" y2="428.0" />
+      <line x1="201.4" y1="298.0" x2="-122.0" y2="428.0" />
+      <line x1="234.9" y1="298.0" x2="-48.0" y2="428.0" />
+      <line x1="268.5" y1="298.0" x2="26.0" y2="428.0" />
+      <line x1="302.1" y1="298.0" x2="100.0" y2="428.0" />
+      <line x1="335.7" y1="298.0" x2="174.0" y2="428.0" />
+      <line x1="369.3" y1="298.0" x2="248.0" y2="428.0" />
+      <line x1="402.8" y1="298.0" x2="322.0" y2="428.0" />
+      <line x1="436.4" y1="298.0" x2="396.0" y2="428.0" />
+      <line x1="470.0" y1="298.0" x2="470.0" y2="428.0" />
+      <line x1="503.6" y1="298.0" x2="544.0" y2="428.0" />
+      <line x1="537.2" y1="298.0" x2="618.0" y2="428.0" />
+      <line x1="570.7" y1="298.0" x2="692.0" y2="428.0" />
+      <line x1="604.3" y1="298.0" x2="766.0" y2="428.0" />
+      <line x1="637.9" y1="298.0" x2="840.0" y2="428.0" />
+      <line x1="671.5" y1="298.0" x2="914.0" y2="428.0" />
+      <line x1="705.1" y1="298.0" x2="988.0" y2="428.0" />
+      <line x1="738.6" y1="298.0" x2="1062.0" y2="428.0" />
+      <line x1="772.2" y1="298.0" x2="1136.0" y2="428.0" />
+      <line x1="805.8" y1="298.0" x2="1210.0" y2="428.0" />
+      <line x1="839.4" y1="298.0" x2="1284.0" y2="428.0" />
+      <line x1="873.0" y1="298.0" x2="1358.0" y2="428.0" />
+      <line x1="2" y1="302" x2="898" y2="302" />
+      <line x1="2" y1="311" x2="898" y2="311" />
+      <line x1="2" y1="322" x2="898" y2="322" />
+      <line x1="2" y1="336" x2="898" y2="336" />
+      <line x1="2" y1="353" x2="898" y2="353" />
+      <line x1="2" y1="374" x2="898" y2="374" />
+      <line x1="2" y1="399" x2="898" y2="399" />
+      <line x1="2" y1="426" x2="898" y2="426" />
+    </g>
+    <line x1="2" y1="0" x2="898" y2="0" stroke="#58a6ff" stroke-width="2" filter="url(#neonGlow)" class="scan-wave"/>
+
+    <!-- ==================== TOP 3D IDENTITY PILLS ==================== -->
+    <!-- Pill 1: @shakibul742 -->
+    <g transform="translate(38, 24)" filter="url(#shadow3d)">
+      <rect x="2" y="3" width="158" height="30" rx="15" fill="#071910"/>
+      <rect x="0" y="0" width="158" height="30" rx="15" fill="#131c2b" stroke="#3fb950" stroke-opacity="0.65" stroke-width="1.2"/>
+      <circle cx="20" cy="15" r="5" fill="#3fb950" class="pulse-ring"/>
+      <circle cx="20" cy="15" r="4" fill="#3fb950"/>
+      <text x="34" y="19.5" class="mono" font-size="13" font-weight="700" fill="#f0f6fc">@shakibul742</text>
+    </g>
+
+    <!-- Pill 2: CyberSecurity Learner -->
+    <g transform="translate(208, 24)" filter="url(#shadow3d)">
+      <rect x="2" y="3" width="222" height="30" rx="15" fill="#08182e"/>
+      <rect x="0" y="0" width="222" height="30" rx="15" fill="#131c2b" stroke="#58a6ff" stroke-opacity="0.65" stroke-width="1.2"/>
+      <path d="M21 8 L27 10.5 L27 15.5 C27 19.2 24.4 22.1 21 23.2 C17.6 22.1 15 19.2 15 15.5 L15 10.5 Z" fill="#0d2744" stroke="#58a6ff" stroke-width="1.5"/>
+      <text x="36" y="19.5" class="sans" font-size="13" font-weight="600" fill="#79c0ff">CyberSecurity Learner</text>
+    </g>
+
+    <!-- Pill 3: Bangladesh -->
+    <g transform="translate(442, 24)" filter="url(#shadow3d)">
+      <rect x="2" y="3" width="138" height="30" rx="15" fill="#180d30"/>
+      <rect x="0" y="0" width="138" height="30" rx="15" fill="#131c2b" stroke="#a371f7" stroke-opacity="0.65" stroke-width="1.2"/>
+      <path d="M21 9 C17.9 9 15.5 11.4 15.5 14.4 C15.5 18.2 21 23 21 23 C21 23 26.5 18.2 26.5 14.4 C26.5 11.4 24.1 9 21 9 Z" fill="#231442" stroke="#d2a8ff" stroke-width="1.5"/>
+      <circle cx="21" cy="14.2" r="2" fill="#d2a8ff"/>
+      <text x="35" y="19.5" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">Bangladesh</text>
+    </g>
+
+    <!-- ==================== 3D EXTRUDED ANIMATED HERO NAME ==================== -->
+    <g class="float-hero" filter="url(#shadow3d)">
+      <!-- 6-Layer True 3D Bevel Extrusion -->
+      <text x="44" y="131" class="sans hero-title" fill="#050d1a">SHAKIBUL ISLAM</text>
+      <text x="43" y="130" class="sans hero-title" fill="#0a1c36">SHAKIBUL ISLAM</text>
+      <text x="42" y="129" class="sans hero-title" fill="#102c54">SHAKIBUL ISLAM</text>
+      <text x="41" y="128" class="sans hero-title" fill="#183e75">SHAKIBUL ISLAM</text>
+      <text x="40" y="127" class="sans hero-title" fill="#1f58a8">SHAKIBUL ISLAM</text>
+      <text x="39" y="126" class="sans hero-title" fill="#388bfd">SHAKIBUL ISLAM</text>
+      <!-- Bright Animated Holographic Front Face -->
+      <text x="38" y="124" class="sans hero-title" fill="url(#heroTextGrad)">SHAKIBUL ISLAM</text>
+
+      <!-- 3D Laser Track Underline -->
+      <rect x="38" y="138" width="445" height="3.2" rx="1.6" fill="#1b2432"/>
+      <line x1="38" y1="139.6" x2="483" y2="139.6" stroke="#58a6ff" stroke-width="3.2" stroke-linecap="round" class="laser-sweep" filter="url(#neonGlow)"/>
+    </g>
+
+    <!-- ==================== 3D FLOATING GLASSMORPHIC BENTO CARDS ==================== -->
+    <!-- Card 1: Focus -->
+    <g class="float-card-1" filter="url(#shadow3d)">
+      <g transform="translate(38, 160)">
+        <rect x="4" y="6" width="548" height="66" rx="13" fill="#061910" stroke="#2ea043" stroke-opacity="0.55" stroke-width="1.1"/>
+        <rect x="0" y="0" width="548" height="66" rx="13" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2"/>
+        <line x1="14" y1="1.2" x2="534" y2="1.2" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2"/>
+        <rect x="0" y="10" width="4.5" height="46" rx="2.2" fill="#3fb950" filter="url(#neonGlow)"/>
+        <!-- 3D Radar Icon -->
+        <rect x="18" y="13" width="40" height="40" rx="10" fill="#0d2818" stroke="#3fb950" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="38" cy="33" r="10" fill="none" stroke="#3fb950" stroke-width="1.6"/>
+        <circle cx="38" cy="33" r="3.8" fill="#3fb950"/>
+        <line x1="38" y1="19" x2="38" y2="23" stroke="#3fb950" stroke-width="1.6"/>
+        <line x1="38" y1="43" x2="38" y2="47" stroke="#3fb950" stroke-width="1.6"/>
+        <line x1="24" y1="33" x2="28" y2="33" stroke="#3fb950" stroke-width="1.6"/>
+        <line x1="48" y1="33" x2="52" y2="33" stroke="#3fb950" stroke-width="1.6"/>
+        <text x="72" y="25" class="mono card-label" fill="#3fb950">FOCUS</text>
+        <text x="72" y="48" class="sans" font-size="18" font-weight="700" fill="#f0f6fc">Defensive Security, SOC Analyst</text>
+      </g>
+    </g>
+
+    <!-- Card 2: Degree -->
+    <g class="float-card-2" filter="url(#shadow3d)">
+      <g transform="translate(38, 242)">
+        <rect x="4" y="6" width="548" height="66" rx="13" fill="#07172e" stroke="#388bfd" stroke-opacity="0.55" stroke-width="1.1"/>
+        <rect x="0" y="0" width="548" height="66" rx="13" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2"/>
+        <line x1="14" y1="1.2" x2="534" y2="1.2" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2"/>
+        <rect x="0" y="10" width="4.5" height="46" rx="2.2" fill="#58a6ff" filter="url(#neonGlow)"/>
+        <!-- 3D Academic Cap Icon -->
+        <rect x="18" y="13" width="40" height="40" rx="10" fill="#0c223d" stroke="#58a6ff" stroke-opacity="0.65" stroke-width="1.2"/>
+        <polygon points="26,31 38,25 50,31 38,37" fill="#13325c" stroke="#58a6ff" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M31 34.5 L31 40 C31 42.2 45 42.2 45 40 L45 34.5" fill="none" stroke="#79c0ff" stroke-width="1.5"/>
+        <line x1="49" y1="31.5" x2="49" y2="39" stroke="#79c0ff" stroke-width="1.5"/>
+        <text x="72" y="25" class="mono card-label" fill="#58a6ff">DEGREE</text>
+        <text x="72" y="48" class="sans" font-size="17.5" font-weight="700" fill="#f0f6fc">B.Sc. in Computer Science &amp; Engineering</text>
+      </g>
+    </g>
+
+    <!-- Card 3: University -->
+    <g class="float-card-3" filter="url(#shadow3d)">
+      <g transform="translate(38, 324)">
+        <rect x="4" y="6" width="548" height="66" rx="13" fill="#170c2e" stroke="#a371f7" stroke-opacity="0.55" stroke-width="1.1"/>
+        <rect x="0" y="0" width="548" height="66" rx="13" fill="url(#glassCard)" stroke="#30363d" stroke-width="1.2"/>
+        <line x1="14" y1="1.2" x2="534" y2="1.2" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2"/>
+        <rect x="0" y="10" width="4.5" height="46" rx="2.2" fill="#a371f7" filter="url(#neonGlow)"/>
+        <!-- 3D Institution Columns Icon -->
+        <rect x="18" y="13" width="40" height="40" rx="10" fill="#1f1238" stroke="#a371f7" stroke-opacity="0.65" stroke-width="1.2"/>
+        <polygon points="26,30 38,23 50,30" fill="#331c5c" stroke="#d2a8ff" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="29.5" y1="31" x2="29.5" y2="41" stroke="#d2a8ff" stroke-width="1.7"/>
+        <line x1="35.2" y1="31" x2="35.2" y2="41" stroke="#d2a8ff" stroke-width="1.7"/>
+        <line x1="40.8" y1="31" x2="40.8" y2="41" stroke="#d2a8ff" stroke-width="1.7"/>
+        <line x1="46.5" y1="31" x2="46.5" y2="41" stroke="#d2a8ff" stroke-width="1.7"/>
+        <line x1="26.5" y1="42" x2="49.5" y2="42" stroke="#d2a8ff" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="72" y="25" class="mono card-label" fill="#d2a8ff">UNIVERSITY</text>
+        <text x="72" y="48" class="sans" font-size="15.8" font-weight="700" fill="#f0f6fc">Pabna University of Science and Technology (PUST)</text>
+      </g>
+    </g>
+
+    <!-- ==================== RIGHT-SIDE 3D ISOMETRIC TESSERACT & HOLOGRAM CORE ==================== -->
+    <!-- 3D Holographic Projector Pedestal -->
+    <g>
+      <ellipse cx="754" cy="354" rx="88" ry="28" fill="#081221" stroke="#388bfd" stroke-opacity="0.6" stroke-width="1.5"/>
+      <ellipse cx="754" cy="354" rx="64" ry="19" fill="none" stroke="#58a6ff" stroke-opacity="0.75" stroke-width="1.2" class="orbit-dash"/>
+      <ellipse cx="754" cy="354" rx="34" ry="10" fill="#58a6ff" fill-opacity="0.32" filter="url(#neonGlow)">
+        <animate attributeName="rx" values="30;42;30" dur="3.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <polygon points="688,354 820,354 846,105 662,105" fill="url(#holoBeam)"/>
+    </g>
+
+    <!-- Back Half of 3D Tilted Orbital Rings (Occluded Behind 3D Stack!) -->
+    <g transform="translate(754, 216) rotate(-23)">
+      <path d="M -98 0 A 98 33 0 0 1 98 0" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+    </g>
+    <g transform="translate(754, 216) rotate(23)">
+      <path d="M -94 0 A 94 31 0 0 1 94 0" fill="none" stroke="#a371f7" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 5"/>
+    </g>
+
+    <!-- 3D Isometric Stacked Hexagonal Platforms + Floating 3D Cyber-Tesseract Cube -->
+    <g filter="url(#shadow3d)">
+      <g class="prism-layer-1">
+        <polygon points="688.2,303.0 754.0,320.0 754.0,336.0 688.2,319.0" fill="#102c52" stroke="#58a6ff" stroke-width="1.1" stroke-linejoin="round"/>
+        <polygon points="754.0,320.0 819.8,303.0 819.8,319.0 754.0,336.0" fill="#091b34" stroke="#58a6ff" stroke-width="1.1" stroke-linejoin="round"/>
+        <polygon points="754.0,252.0 819.8,269.0 819.8,303.0 754.0,320.0 688.2,303.0 688.2,269.0" fill="url(#prismTopBlue)" fill-opacity="0.92" stroke="#58a6ff" stroke-width="1.4" stroke-linejoin="round"/>
+        <polygon points="754.0,262.9 798.8,274.4 798.8,297.6 754.0,309.1 709.2,297.6 709.2,274.4" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 3"/>
+        <polyline points="688.2,303.0 754.0,320.0 819.8,303.0" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <g class="prism-layer-2">
+        <polygon points="700.3,250.0 754.0,264.0 754.0,278.0 700.3,264.0" fill="#2b1754" stroke="#bc8cff" stroke-width="1.1" stroke-linejoin="round"/>
+        <polygon points="754.0,264.0 807.7,250.0 807.7,264.0 754.0,278.0" fill="#1a0d36" stroke="#bc8cff" stroke-width="1.1" stroke-linejoin="round"/>
+        <polygon points="754.0,208.0 807.7,222.0 807.7,250.0 754.0,264.0 700.3,250.0 700.3,222.0" fill="url(#prismTopViolet)" fill-opacity="0.92" stroke="#bc8cff" stroke-width="1.4" stroke-linejoin="round"/>
+        <polygon points="754.0,217.0 790.5,226.5 790.5,245.5 754.0,255.0 717.5,245.5 717.5,226.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 3"/>
+        <polyline points="700.3,250.0 754.0,264.0 807.7,250.0" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <g class="tesseract-outer">
+        <!-- Inner Glowing 3D Core Cube (Visible Inside Translucent Outer 3D Cube!) -->
+        <g class="tesseract-inner" filter="url(#neonGlow)">
+          <polygon points="738.4,155.0 754.0,164.0 754.0,182.0 738.4,173.0" fill="#238636" fill-opacity="0.95" stroke="#aff5b4" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="754.0,164.0 769.6,155.0 769.6,173.0 754.0,182.0" fill="#196c2e" fill-opacity="0.95" stroke="#aff5b4" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="754.0,146.0 769.6,155.0 754.0,164.0 738.4,155.0" fill="#56d364" fill-opacity="0.95" stroke="#aff5b4" stroke-width="1.3" stroke-linejoin="round"/>
+        <polyline points="738.4,155.0 754.0,164.0 769.6,155.0" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
+        <line x1="754.0" y1="164.0" x2="754.0" y2="182.0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.4"/>
+        </g>
+        <!-- Translucent Outer 3D Isometric Cube -->
+        <polygon points="722.8,146.0 754.0,164.0 754.0,200.0 722.8,182.0" fill="#12365e" fill-opacity="0.78" stroke="#79c0ff" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="754.0,164.0 785.2,146.0 785.2,182.0 754.0,200.0" fill="#0b223d" fill-opacity="0.78" stroke="#79c0ff" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="754.0,128.0 785.2,146.0 754.0,164.0 722.8,146.0" fill="url(#cubeTop)" fill-opacity="0.78" stroke="#79c0ff" stroke-width="1.3" stroke-linejoin="round"/>
+        <polyline points="722.8,146.0 754.0,164.0 785.2,146.0" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
+        <line x1="754.0" y1="164.0" x2="754.0" y2="200.0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.4"/>
+      </g>
+    </g>
+
+    <!-- Front Half of 3D Tilted Orbital Rings + Orbiting 3D Satellites (In Front of 3D Stack!) -->
+    <g transform="translate(754, 216) rotate(-23)">
+      <path d="M 98 0 A 98 33 0 0 1 -98 0" fill="none" stroke="#58a6ff" stroke-opacity="0.88" stroke-width="1.8"/>
+      <circle r="4.5" fill="#79c0ff" filter="url(#neonGlow)">
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M 98 0 A 98 33 0 1 1 -98 0 A 98 33 0 1 1 98 0"/>
+      </circle>
+    </g>
+    <g transform="translate(754, 216) rotate(23)">
+      <path d="M 94 0 A 94 31 0 0 1 -94 0" fill="none" stroke="#a371f7" stroke-opacity="0.88" stroke-width="1.8"/>
+      <circle r="4" fill="#d2a8ff" filter="url(#neonGlow)">
+        <animateMotion dur="6.6s" repeatCount="indefinite" path="M -94 0 A 94 31 0 1 0 94 0 A 94 31 0 1 0 -94 0"/>
+      </circle>
+    </g>
+
+    <!-- HUD Readout Centered Cleanly Under 3D Pedestal -->
+    <text x="754" y="402" text-anchor="middle" class="mono hud-caption" fill="#8b949e">SOC &#183; BLUE TEAM &#183; DFIR</text>
+  </g>
+
+  <rect x="2" y="2" width="896" height="426" rx="18" ry="18" fill="none" stroke="url(#stageBorder)" stroke-width="2"/>
+</svg>
